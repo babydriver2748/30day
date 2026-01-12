@@ -6,7 +6,12 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
+import androidx.compose.animation.animateContentSize
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.SpringSpec
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -20,6 +25,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
@@ -30,6 +39,7 @@ import androidx.compose.ui.unit.dp
 import com.example.thirtyday.data.AllTask
 import com.example.thirtyday.model.Task
 import com.example.thirtyday.ui.theme.ThirtyDayTheme
+import kotlin.math.exp
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -87,12 +97,20 @@ fun TaskItem(
     @DrawableRes image: Int,
     modifier: Modifier = Modifier
 ) {
+    var expended by remember { mutableStateOf(false) }
+
     Card(modifier = modifier.padding(8.dp)) {
         Column(
             modifier = modifier
                 .padding(8.dp)
                 .fillMaxWidth()
                 .clip(MaterialTheme.shapes.medium)
+                .animateContentSize(
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioLowBouncy,
+                        stiffness = Spring.StiffnessMedium
+                    )
+                )
         ) {
             Text(
                 text = stringResource(day), style = MaterialTheme.typography.titleMedium
@@ -101,7 +119,12 @@ fun TaskItem(
                 text = stringResource(title), style = MaterialTheme.typography.headlineSmall
             )
             Card(
-                shape = RoundedCornerShape(topEnd = 20.dp, bottomEnd = 20.dp, topStart = 0.dp, bottomStart = 0.dp),
+                shape = RoundedCornerShape(
+                    topEnd = 20.dp,
+                    bottomEnd = 20.dp,
+                    topStart = 0.dp,
+                    bottomStart = 0.dp
+                ),
                 modifier = modifier
                     .padding(top = 5.dp, bottom = 5.dp)
                     .size(width = 400.dp, height = 200.dp)
@@ -109,14 +132,18 @@ fun TaskItem(
                 Image(
                     painter = painterResource(image),
                     contentDescription = null,
-                    modifier = modifier.fillMaxSize(),
+                    modifier = modifier
+                        .fillMaxSize()
+                        .clickable { expended = !expended },
                     contentScale = ContentScale.Crop
 
                 )
             }
-            Text(
-                text = stringResource(description), style = MaterialTheme.typography.titleSmall
-            )
+            if(expended){
+                Text(
+                    text = stringResource(description), style = MaterialTheme.typography.titleSmall
+                )
+            }
         }
     }
 }
