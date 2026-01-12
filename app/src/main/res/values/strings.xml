@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">thirtyDay</string>
+    <string name="day1">Day 1</string>
+    <string name="day2">Day 2</string>
+    <string name="day3">Day 3</string>
+    <string name="day4">Day 4</string>
+    <string name="day5">Day 5</string>
+    <string name="day6">Day 6</string>
+    <string name="day7">Day 7</string>
+    <string name="day8">Day 8</string>
+    <string name="day9">Day 9</string>
+    <string name="day10">Day 10</string>
+    <string name="day11">Day 11</string>
+    <string name="day12">Day 12</string>
+    <string name="day13">Day 13</string>
+    <string name="day14">Day 14</string>
+    <string name="day15">Day 15</string>
+    <string name="day16">Day 16</string>
+    <string name="day17">Day 17</string>
+    <string name="day18">Day 18</string>
+    <string name="day19">Day 19</string>
+    <string name="day20">Day 20</string>
+    <string name="day21">Day 21</string>
+    <string name="day22">Day 22</string>
+    <string name="day23">Day 23</string>
+    <string name="day24">Day 24</string>
+    <string name="day25">Day 25</string>
+    <string name="day26">Day 26</string>
+    <string name="day27">Day 27</string>
+    <string name="day28">Day 28</string>
+    <string name="day29">Day 29</string>
+    <string name="day30">Day 30</string>
+    <string name="day1_title">Drink 2 Liters of Water</string>
+    <string name="day1_description">Fill a large bottle in the morning and aim to finish it by dinner to stay hydrated and focused.</string>
+
+    <string name="day2_title">10-Minute Stretching</string>
+    <string name="day2_description">Do a simple stretching routine to wake up your muscles and improve flexibility.</string>
+
+    <string name="day3_title">Digital Detox Hour</string>
+    <string name="day3_description">Put your phone on airplane mode for one hour before bed to improve sleep quality.</string>
+
+    <string name="day4_title">Eat a Healthy Breakfast</string>
+    <string name="day4_description">Start your day with protein and fiber, like oatmeal with fruit or eggs and toast.</string>
+
+    <string name="day5_title">Write in a Journal</string>
+    <string name="day5_description">Spend 5 minutes writing down your thoughts or things you are grateful for today.</string>
+
+    <string name="day6_title">Call a Friend</string>
+    <string name="day6_description">Reconnect with a loved one you haven\'t spoken to in a while for a quick chat.</string>
+
+    <string name="day7_title">Declutter One Space</string>
+    <string name="day7_description">Organize a single drawer, shelf, or corner of your room to clear your mind.</string>
+
+    <string name="day8_title">Try a New Recipe</string>
+    <string name="day8_description">Cook a meal using a vegetable or ingredient you don\'t usually eat.</string>
+
+    <string name="day9_title">Meditate for 5 Minutes</string>
+    <string name="day9_description">Sit in silence, close your eyes, and focus solely on your breathing.</string>
+
+    <string name="day10_title">Go to Bed Early</string>
+    <string name="day10_description">Get into bed 30 minutes earlier than usual to ensure a full night of rest.</string>
+
+    <string name="day11_title">No Sugar Day</string>
+    <string name="day11_description">Try to avoid added sugars in your coffee, snacks, and meals for just one day.</string>
+
+    <string name="day12_title">Read a Book</string>
+    <string name="day12_description">Swap screen time for 20 minutes of reading a physical book or magazine.</string>
+
+    <string name="day13_title">Listen to Music</string>
+    <string name="day13_description">Make a playlist of your favorite upbeat songs and listen to it while working or walking.</string>
+
+    <string name="day14_title">Practice Gratitude</string>
+    <string name="day14_description">List three things that happened today that made you smile.</string>
+
+    <string name="day15_title">Deep Breathing</string>
+    <string name="day15_description">Practice the 4-7-8 breathing technique to lower stress levels instantly.</string>
+
+    <string name="day16_title">Random Act of Kindness</string>
+    <string name="day16_description">Hold the door for someone, give a compliment, or help a neighbor.</string>
+
+    <string name="day17_title">Limit Caffeine</string>
+    <string name="day17_description">Switch your afternoon coffee to herbal tea or water to prevent jitters.</string>
+
+    <string name="day18_title">Watch a Sunrise or Sunset</string>
+    <string name="day18_description">Take a moment to watch the sky change colors and appreciate the beauty of nature.</string>
+
+    <string name="day19_title">Plank Challenge</string>
+    <string name="day19_description">Try to hold a plank for 30 to 60 seconds to engage your core.</string>
+
+    <string name="day20_title">Organize Your Emails</string>
+    <string name="day20_description">Spend 15 minutes deleting old emails and unsubscribing from newsletters.</string>
+
+    <string name="day21_title">Veggie Dinner</string>
+    <string name="day21_description">Commit to making one meal today completely plant-based.</string>
+
+    <string name="day22_title">Take a Power Nap</string>
+    <string name="day22_description">Rest your eyes for 20 minutes in the afternoon to recharge (set an alarm!).</string>
+
+    <string name="day23_title">Learn Something New</string>
+    <string name="day23_description">Read an article or watch a video about a topic you know nothing about.</string>
+
+    <string name="day24_title">Self-Massage</string>
+    <string name="day24_description">Use a tennis ball or foam roller to work out tension in your back or feet.</string>
+
+    <string name="day25_title">No Complaining Day</string>
+    <string name="day25_description">Challenge yourself to go 24 hours without voicing negative complaints.</string>
+
+    <string name="day26_title">Walk a New Route</string>
+    <string name="day26_description">Take a different path on your daily walk to stimulate your brain with new sights.</string>
+
+    <string name="day27_title">Define a Goal</string>
+    <string name="day27_description">Write down one major goal you want to achieve next month and the first step to get there.</string>
+
+    <string name="day28_title">Cold Water Splash</string>
+    <string name="day28_description">Wash your face with cold water in the morning to wake up your skin and senses.</string>
+
+    <string name="day29_title">Donate Old Items</string>
+    <string name="day29_description">Find three items of clothing you don\'t wear and set them aside for donation.</string>
+
+    <string name="day30_title">Reflect on the Month</string>
+    <string name="day30_description">Look back at the last 30 days and acknowledge the progress you have made.</string>
+
+</resources>
